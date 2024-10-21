@@ -1,7 +1,5 @@
 This repository is written with JavaScript and not TypeScript, so variables aren't defined with a specific type. However, there are some common conventions used within the project that can help developers understand it better.
 
-#JSON Objects and Arrays
-
 ## Potential Word Item
 This data structure specifies a word that can be potentially placed within the puzzle.
 
